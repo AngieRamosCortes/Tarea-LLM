@@ -1,0 +1,68 @@
+Documento de Ejemplo para el Sistema RAG
+Autor: Angie Ramos
+Fecha: Noviembre 2025
+
+Este es un documento de ejemplo que puede ser utilizado para probar el sistema RAG.
+
+Introducción a los Sistemas RAG
+
+Los sistemas RAG (Retrieval-Augmented Generation) representan una innovación importante
+en el campo de la inteligencia artificial y el procesamiento de lenguaje natural.
+Estos sistemas combinan lo mejor de dos mundos: la capacidad de búsqueda y recuperación
+de información específica, junto con la potencia de los modelos de lenguaje grande
+para generar respuestas coherentes y contextualizadas.
+
+Componentes Técnicos
+
+Un sistema RAG típicamente incluye:
+
+1. Base de Datos Vectorial: Almacena representaciones numéricas (embeddings) de documentos
+2. Modelo de Embeddings: Convierte texto en vectores (ej: OpenAI text-embedding-3-small)
+3. Sistema de Recuperación: Busca documentos relevantes por similitud semántica
+4. Modelo de Lenguaje: Genera respuestas basadas en el contexto recuperado (ej: GPT-4)
+5. Orquestador: Framework que coordina todos los componentes (ej: LangChain)
+
+Aplicaciones Prácticas
+
+Los sistemas RAG son útiles en múltiples escenarios empresariales y académicos:
+
+- Asistentes virtuales empresariales que responden consultas sobre políticas internas
+- Sistemas de atención al cliente que consultan bases de conocimiento
+- Herramientas educativas que ayudan a estudiantes con material de estudio
+- Plataformas de investigación que analizan grandes volúmenes de documentos técnicos
+
+Ventajas Competitivas
+
+Comparado con otras aproximaciones como el fine-tuning de modelos:
+
+- Menor costo: No requiere reentrenamiento costoso del modelo base
+- Mayor flexibilidad: La base de conocimientos se actualiza fácilmente
+- Mejor trazabilidad: Se puede verificar de dónde proviene cada respuesta
+- Reducción de errores: Menos alucinaciones al basarse en documentos reales
+
+Consideraciones de Implementación
+
+Al implementar un sistema RAG, es importante considerar:
+
+- Tamaño óptimo de chunks: Generalmente entre 500-2000 tokens
+- Estrategia de overlap: Solapamiento entre chunks para mantener contexto
+- Número de documentos a recuperar: Balance entre relevancia y contexto
+- Calidad de los embeddings: Usar modelos de embeddings de alta calidad
+- Diseño del prompt: Instrucciones claras sobre cómo usar el contexto recuperado
+
+Tecnologías Utilizadas en Este Proyecto
+
+Este proyecto utiliza tecnologías de vanguardia:
+
+- LangChain: Framework Python para orquestar aplicaciones LLM
+- OpenAI: Proveedor de modelos de embeddings y GPT
+- Pinecone: Base de datos vectorial serverless de alto rendimiento
+- Python: Lenguaje de programación principal
+- dotenv: Gestión segura de variables de entorno
+
+Conclusión
+
+Los sistemas RAG representan una herramienta poderosa para crear aplicaciones
+inteligentes que pueden responder preguntas específicas basándose en información
+verificable y actualizable. Su implementación es accesible para desarrolladores
+gracias a frameworks como LangChain y servicios cloud como Pinecone.
