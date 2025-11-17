@@ -99,6 +99,14 @@ PINECONE_API_KEY=tu_clave_de_pinecone_aqui
 
 - **OpenAI**: Ve a [https://platform.openai.com/api-keys](https://platform.openai.com/api-keys) y crea una nueva clave
 - **Pinecone**: Ve a [https://app.pinecone.io/](https://app.pinecone.io/), crea un proyecto y obtén tu API key
+  
+<img width="921" height="225" alt="image" src="https://github.com/user-attachments/assets/3f5f8940-26ce-4303-8ca6-6b9dbecf4559" />
+<img width="921" height="184" alt="image" src="https://github.com/user-attachments/assets/9a60facb-4af0-4585-a618-49e56200200f" />
+
+Luego de la creación de las llaves, creamos un entorno virtual con python -m venv venv Activamos el entorno virtual con: venv\Scripts\activate e instalamos las dependencias con pip install -r requirements.txt. Como se muestra a continuación:
+<img width="921" height="510" alt="image" src="https://github.com/user-attachments/assets/20dc8984-8e63-4e7d-b6d4-145a3e55d25b" />
+<img width="921" height="525" alt="image" src="https://github.com/user-attachments/assets/6aba6cfc-5c88-403a-9525-e438dbba7059" />
+
 
 ## Estructura del Proyecto
 
@@ -121,6 +129,20 @@ Tarea-LLM/
 ```bash
 python rag_system.py
 ```
+Ahora ejecutamos el sistema RAG con python rag_system.py
+<img width="921" height="264" alt="image" src="https://github.com/user-attachments/assets/3330f5d7-cb80-4ec6-8de2-78fe3a8bd9f0" />
+
+Inicio del sistema
+<img width="921" height="162" alt="image" src="https://github.com/user-attachments/assets/7445152b-9520-4c88-a67e-508e34734ab7" />
+
+Procesos completados
+<img width="921" height="262" alt="image" src="https://github.com/user-attachments/assets/35b02416-dcbf-4ab3-864d-b71da5b8f316" />
+<img width="921" height="426" alt="image" src="https://github.com/user-attachments/assets/e2fd3ec5-6809-4ffb-8362-ea20262c4d82" />
+
+Diferente respuesta para una nueva consulta
+<img width="921" height="428" alt="image" src="https://github.com/user-attachments/assets/511bacff-8952-4843-b41c-5787da994f4e" />
+<img width="921" height="198" alt="image" src="https://github.com/user-attachments/assets/38db7d99-32b9-4427-8a9b-731d1121850b" />
+
 
 ### Ejemplo de Uso
 
